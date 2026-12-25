@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "itemswap",
+  "version": "${version}",
+  "name": "ItemSwap",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.itemswap.ItemSwap"] },
+  "depends": { "fabricloader": ">=0.16.9", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
